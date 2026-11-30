@@ -1,11 +1,15 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (13/11/2026 a 28/11/2026)
+Últimos 15 dias (15/11/2026 a 30/11/2026)
 
-Atualizado em: 28/11/2026 09:01
+Atualizado em: 30/11/2026 09:01
 
 ---
 
 🗂️ APP PRATIC RH  - CLOUD
+
+🔧 Melhoria | OS #20371 — Habilitar Multiplos Empregadores na Listagem Completa
+
+Habilitar quando parametrizado Multiplos Empregadores na Listagem de Folha Completa [ 1 - colado-20261126-165455.png ]
 
 🔧 Melhoria | OS #20368 — Geração dos S-1200/S-1210 separados quando tem FILIAIS
 
@@ -63,13 +67,5 @@ Na geração o S-1010 (ID = 33589 ) agora tem um tag <observacao> obrigatória s
 Na geração o S-1000 (ID = 33588 ) agora a tag <indOptRegEletron> não pode preencher se iniValid for igual ou posterior a [2026-02]. [ 2 - colado-20261123-144726.png ] - T:\Layout\E-social\Layout_v. S-1.3\Layout_v.S-1.3 - nota 07.2026
 
 🔧 Melhoria | OS #20319 — Cálculo/Eliminar Folha  Mensal
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #20298 — CALCULO 13º - DIARISTA
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #20301 — Importar Acumulado - Jose Roberto Dias
 
 ⚠️ Em desenvolvimento...
