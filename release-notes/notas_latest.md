@@ -1,11 +1,15 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (15/11/2026 a 30/11/2026)
+Últimos 15 dias (16/11/2026 a 01/12/2026)
 
-Atualizado em: 30/11/2026 09:01
+Atualizado em: 01/12/2026 09:01
 
 ---
 
 🗂️ APP PRATIC RH  - CLOUD
+
+✅ Correção | OS #20369 — Previsão de Férias
+
+Funcionário 171 (filial 1), foi transferido dia 01/09/2026 para a filial 002, no código 238, quando ele foi transferido ele tinha 15 dias de férias do periodo 24/11/2024 a 25/11/2025, que foi gozado em 10/2026 na filial 002, [ 1 - colado-20261126-162728.png ] ou seja ele tirou 15 dias de férias ref. a esse periodo na filial 001 [ 2 - colado-20261126-162855.png ] e o restante dos 15 dias, na filial 002. E agora quando lista o relatório de previsão de férias, o sistema continua trazendo 15 dias desse período, sistema não está conseguindo olhar os históricos dessas férias. [ 3 - colado-20261126-163344.png ] [ 4 - colado-20261126-163422.png ]
 
 🔧 Melhoria | OS #20371 — Habilitar Multiplos Empregadores na Listagem Completa
 
@@ -57,6 +61,10 @@ na tela de contrato de trabalho padrão, o contrato de trabalho tem que passar o
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
 
+🔧 Melhoria | OS #20359 — Alteração Layout ESOCIAL - Escala 5x2
+
+Incluir no campo: Tipo de Jornada, as novas opções conforme abaixo: (Layout: [ 4 - Layout ] )
+
 🔧 Melhoria | OS #20352 — RELATORIO DE BASES - EM EXCEL
 
 Fazer o Gerador em Excel Nuvem - [ 2 - colado-20261124-152117.png ]
@@ -69,3 +77,8 @@ Na geração o S-1000 (ID = 33588 ) agora a tag <indOptRegEletron> não pode pre
 🔧 Melhoria | OS #20319 — Cálculo/Eliminar Folha  Mensal
 
 ⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #14952 — SOLICITAÇÃO - APP HOLERITE / FÉRIAS
+
+Relatórios / Férias / Aviso de Férias / Aviso Prévio de Férias (Pagto Digital) - essa opção não existe cálculo, então precisamos ver uma forma para o cliente enviar a notificação
+Precisamos também incluir no APP, o "Recibo de Férias Modelo 2 - por Periodo", o relatório fica em: Relatórios / Férias / Recibo de Férias / Recibo de Férias - Por Periodo - acrescentar essa
