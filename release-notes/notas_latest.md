@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (16/11/2026 a 01/12/2026)
+Últimos 15 dias (17/11/2026 a 02/12/2026)
 
-Atualizado em: 01/12/2026 09:01
+Atualizado em: 02/12/2026 09:01
 
 ---
 
@@ -60,6 +60,22 @@ O Dashboard do calculo de folha não ta ataulizando o holerite e a conferencia d
 na tela de contrato de trabalho padrão, o contrato de trabalho tem que passar o campo novo CONISG = false
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
+
+🔧 Melhoria | OS #20387 — ERRO CALCULO FOLHA - GUMERCINDO
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20383 — Admissão de Transferência 
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20382 — Novas Rubricas - Afastamento Paternidade
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20381 — TPJORNADA - erro envio S-2200 E S-2206
+
+⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20359 — Alteração Layout ESOCIAL - Escala 5x2
 
