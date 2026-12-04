@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (18/11/2026 a 03/12/2026)
+Últimos 15 dias (19/11/2026 a 04/12/2026)
 
-Atualizado em: 03/12/2026 09:01
+Atualizado em: 04/12/2026 09:01
 
 ---
 
@@ -56,7 +56,33 @@ Adicionar a rotina de apuração de adiantamento/plr na nuvem ... [ 1 - colado-2
 O Dashboard do calculo de folha não ta ataulizando o holerite e a conferencia da folha quando mexenos no digitado e nas férias [ 2 - colado-20261105-100646.png ]
 na tela de contrato de trabalho padrão, o contrato de trabalho tem que passar o campo novo CONISG = false
 
+🔧 Melhoria | OS #19800 — APP RH NUVEM - IMPLEMENTACAO DO ASSISTENTE DE IA
+
+Consultar Admissão de colaborador demitido
+Consultar Colaboradores que recebem por pix
+Quais Colaboradores tem multiplo Vinculo?
+Existem nessa empresa Colaborador Intermitente?
+Sócios - Cadastros e Ficha de Registro + Dependentes - Cadastro e Pensão Judicial + Aniversários
+não ta respondendo perguntas sobre sócios
+Autônomos - Cadastro + Aniversários
+Conferência de Imposto - Sistema vs ESocial ->
+Tem Acesso as mesmos dados que a tela apresenta
+Rpa de Autônomos ->
+Tem Acesso as masmas informações que a pesquisa e visualização do RPA tem
+Sindicatos - dados - parametros de calculo
+Situação: ativo/inativo (se o evento está disponível para uso)
+Por empresa: conseguir ver os dados
+Por evento: conseguir ver os dados
+
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
+
+🔧 Melhoria | OS #20401 — S-1200 13º SALARIO
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20396 — S-1210 FUNC AFASTADO C/ DECIMO
+
+⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20393 — FERIAS BI PARTIDA - CONSIGNADO RENEGOCIADO
 
@@ -90,10 +116,6 @@ Fazer o Gerador em Excel Nuvem - [ 2 - colado-20261124-152117.png ]
 
 Na geração o S-1010 (ID = 33589 ) agora tem um tag <observacao> obrigatória somente para evento com tpRubr = 4, pensei ao invés de criar esse campo, mandar o nome da rubrica nesse campo automático, porque são poucos eventos usando esse tipo 4, caso não concordar, então criar o campo Observação em Cadastro / Tabelas / Eventos - [ 1 - colado-20261123-144204.png ]
 Na geração o S-1000 (ID = 33588 ) agora a tag <indOptRegEletron> não pode preencher se iniValid for igual ou posterior a [2026-02]. [ 2 - colado-20261123-144726.png ] - T:\Layout\E-social\Layout_v. S-1.3\Layout_v.S-1.3 - nota 07.2026
-
-🔧 Melhoria | OS #20319 — Cálculo/Eliminar Folha  Mensal
-
-⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #14952 — SOLICITAÇÃO - APP HOLERITE / FÉRIAS
 
