@@ -1350,6 +1350,11 @@
       "oseCod": "20396",
       "dataProcessamento": "04/12/2026 09:01",
       "incluida": true
+    },
+    {
+      "oseCod": "19847",
+      "dataProcessamento": "05/12/2026 09:01",
+      "incluida": true
     }
   ]
 }

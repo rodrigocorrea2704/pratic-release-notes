@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (19/11/2026 a 04/12/2026)
+Últimos 15 dias (20/11/2026 a 05/12/2026)
 
-Atualizado em: 04/12/2026 09:01
+Atualizado em: 05/12/2026 09:01
 
 ---
 
@@ -45,10 +45,6 @@ Como cadastrar uma empresa para usar Tomador de Serviço?
 🔧 Melhoria | OS #20332 — Descrição: Quadro Horario Específico
 
 Acrescentar no nome Quandro Horario (Específico), tanto no atalho como ao abrir a tela. [ 1 - colado-20261118-164229.png ]
-
-🔧 Melhoria | OS #20335 — quadro especifico não aparece
-
-⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20255 — Calculo de IR Adiantamento e PLR
 
@@ -116,6 +112,10 @@ Fazer o Gerador em Excel Nuvem - [ 2 - colado-20261124-152117.png ]
 
 Na geração o S-1010 (ID = 33589 ) agora tem um tag <observacao> obrigatória somente para evento com tpRubr = 4, pensei ao invés de criar esse campo, mandar o nome da rubrica nesse campo automático, porque são poucos eventos usando esse tipo 4, caso não concordar, então criar o campo Observação em Cadastro / Tabelas / Eventos - [ 1 - colado-20261123-144204.png ]
 Na geração o S-1000 (ID = 33588 ) agora a tag <indOptRegEletron> não pode preencher se iniValid for igual ou posterior a [2026-02]. [ 2 - colado-20261123-144726.png ] - T:\Layout\E-social\Layout_v. S-1.3\Layout_v.S-1.3 - nota 07.2026
+
+🔧 Melhoria | OS #19847 — SOLICITAÇÃO / BANCO ELETRÔNICO / FUNCS EM LOTE
+
+⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #14952 — SOLICITAÇÃO - APP HOLERITE / FÉRIAS
 
