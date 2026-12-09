@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (23/11/2026 a 08/12/2026)
+Últimos 15 dias (24/11/2026 a 09/12/2026)
 
-Atualizado em: 08/12/2026 09:01
+Atualizado em: 09/12/2026 09:01
 
 ---
 
