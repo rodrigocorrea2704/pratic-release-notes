@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (24/11/2026 a 09/12/2026)
+Últimos 15 dias (25/11/2026 a 10/12/2026)
 
-Atualizado em: 09/12/2026 09:01
+Atualizado em: 10/12/2026 09:01
 
 ---
 
@@ -92,10 +92,6 @@ Por evento: conseguir ver os dados
 
 ⚠️ Em desenvolvimento...
 
-🔧 Melhoria | OS #20382 — Novas Rubricas - Afastamento Paternidade
-
-⚠️ Em desenvolvimento...
-
 🔧 Melhoria | OS #20381 — TPJORNADA - erro envio S-2200 E S-2206
 
 ⚠️ Em desenvolvimento...
@@ -112,6 +108,15 @@ Fazer o Gerador em Excel Nuvem - [ 2 - colado-20261124-152117.png ]
 
 Na geração o S-1010 (ID = 33589 ) agora tem um tag <observacao> obrigatória somente para evento com tpRubr = 4, pensei ao invés de criar esse campo, mandar o nome da rubrica nesse campo automático, porque são poucos eventos usando esse tipo 4, caso não concordar, então criar o campo Observação em Cadastro / Tabelas / Eventos - [ 1 - colado-20261123-144204.png ]
 Na geração o S-1000 (ID = 33588 ) agora a tag <indOptRegEletron> não pode preencher se iniValid for igual ou posterior a [2026-02]. [ 2 - colado-20261123-144726.png ] - T:\Layout\E-social\Layout_v. S-1.3\Layout_v.S-1.3 - nota 07.2026
+
+🔧 Melhoria | OS #20163 — Controle Automático do Vencimento do Contrato/Prorrogação
+
+Bel do União, solicitou que o sistema faça o controle automático do vencimento do contrato seguido de prorrogação.
+Em Trabalhadores / Colaboradores / Contratos de Experiência: eu efetivei o funcionário errado (2021 / funcs: 41), [ 9 - colado-20261126-132127.png ] após efetivar o funcionário, o sistema alterou o vinculo para o código 10, nesse caso eu entrei no cadastro do funcionário, e voltei o vinculo para o código 60, [ 10 - colado-20261126-132318.png ] porém o campo de dias de contrato está bloqueado, precisamos liberar o campo dias dos contratos, [ 11 - colado-20261126-132402.png ] e incluir uma forma de fazer aparecer o funcionário em contrato de experiência novamente.
+Em Contratos de experiência, quem já foi efetivado/prorrogado ganha o botão Desfazer efetivação / Desfazer prorrogação (informar o motivo). [ 12 - tela-desfazer-prorrogacao.jpg ]
+Efetivação desfeita: o vínculo volta ao de antes e o colaborador volta para a lista. Prorrogação desfeita: os dias voltam ao anterior e dá para prorrogar de novo.
+S-2206 já transmitido: marcar "Gerar o S-2206 de reversão" e transmitir o novo evento.
+No cadastro, os dias de contrato liberam com vínculo 60/65/70/75; o vínculo fica bloqueado enquanto estiver efetivado (use o Desfazer).
 
 🔧 Melhoria | OS #19847 — SOLICITAÇÃO / BANCO ELETRÔNICO / FUNCS EM LOTE
 
