@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (25/11/2026 a 10/12/2026)
+Últimos 15 dias (26/11/2026 a 11/12/2026)
 
-Atualizado em: 10/12/2026 09:01
+Atualizado em: 11/12/2026 09:01
 
 ---
 
@@ -72,6 +72,10 @@ Por evento: conseguir ver os dados
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
 
+🔧 Melhoria | OS #20426 — S-2205 gerando com a TAG - COTA 
+
+⚠️ Em desenvolvimento...
+
 🔧 Melhoria | OS #20401 — S-1200 13º SALARIO
 
 ⚠️ Em desenvolvimento...
@@ -85,6 +89,10 @@ Por evento: conseguir ver os dados
 ⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20387 — ERRO CALCULO FOLHA - GUMERCINDO
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20382 — Novas Rubricas - Afastamento Paternidade
 
 ⚠️ Em desenvolvimento...
 
@@ -104,10 +112,9 @@ Incluir no campo: Tipo de Jornada, as novas opções conforme abaixo: (Layout: [
 
 Fazer o Gerador em Excel Nuvem - [ 2 - colado-20261124-152117.png ]
 
-🔧 Melhoria | OS #20344 — Alterações LAYOUT - ESOCIAL
+✅ Correção | OS #20233 — Abrir Tela pela Pesquisa Rapida
 
-Na geração o S-1010 (ID = 33589 ) agora tem um tag <observacao> obrigatória somente para evento com tpRubr = 4, pensei ao invés de criar esse campo, mandar o nome da rubrica nesse campo automático, porque são poucos eventos usando esse tipo 4, caso não concordar, então criar o campo Observação em Cadastro / Tabelas / Eventos - [ 1 - colado-20261123-144204.png ]
-Na geração o S-1000 (ID = 33588 ) agora a tag <indOptRegEletron> não pode preencher se iniValid for igual ou posterior a [2026-02]. [ 2 - colado-20261123-144726.png ] - T:\Layout\E-social\Layout_v. S-1.3\Layout_v.S-1.3 - nota 07.2026
+Ao executar a tela para abrir pelo pesquisar não esta abrindo Enviar notificaçao para App (app cloud) [ 2 - colado-20261028-160110.png ]
 
 🔧 Melhoria | OS #20163 — Controle Automático do Vencimento do Contrato/Prorrogação
 
@@ -117,6 +124,10 @@ Em Contratos de experiência, quem já foi efetivado/prorrogado ganha o botão D
 Efetivação desfeita: o vínculo volta ao de antes e o colaborador volta para a lista. Prorrogação desfeita: os dias voltam ao anterior e dá para prorrogar de novo.
 S-2206 já transmitido: marcar "Gerar o S-2206 de reversão" e transmitir o novo evento.
 No cadastro, os dias de contrato liberam com vínculo 60/65/70/75; o vínculo fica bloqueado enquanto estiver efetivado (use o Desfazer).
+
+🔧 Melhoria | OS #20133 — Menu Adicionado no Atalho / Não funciona
+
+⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #19847 — SOLICITAÇÃO / BANCO ELETRÔNICO / FUNCS EM LOTE
 
