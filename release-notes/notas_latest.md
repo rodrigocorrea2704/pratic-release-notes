@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (26/11/2026 a 11/12/2026)
+Últimos 15 dias (27/11/2026 a 12/12/2026)
 
-Atualizado em: 11/12/2026 09:01
+Atualizado em: 12/12/2026 09:01
 
 ---
 
@@ -42,16 +42,6 @@ Como alterar o quadro de horário para 5x2?
 Como Importar o Consignado?
 Como cadastrar uma empresa para usar Tomador de Serviço?
 
-🔧 Melhoria | OS #20332 — Descrição: Quadro Horario Específico
-
-Acrescentar no nome Quandro Horario (Específico), tanto no atalho como ao abrir a tela. [ 1 - colado-20261118-164229.png ]
-
-🔧 Melhoria | OS #20255 — Calculo de IR Adiantamento e PLR
-
-Adicionar a rotina de apuração de adiantamento/plr na nuvem ... [ 1 - colado-20261030-155712.png ]
-O Dashboard do calculo de folha não ta ataulizando o holerite e a conferencia da folha quando mexenos no digitado e nas férias [ 2 - colado-20261105-100646.png ]
-na tela de contrato de trabalho padrão, o contrato de trabalho tem que passar o campo novo CONISG = false
-
 🔧 Melhoria | OS #19800 — APP RH NUVEM - IMPLEMENTACAO DO ASSISTENTE DE IA
 
 Consultar Admissão de colaborador demitido
@@ -71,6 +61,14 @@ Por empresa: conseguir ver os dados
 Por evento: conseguir ver os dados
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
+
+🔧 Melhoria | OS #20433 — TIPO DE JORNADA - COM DOIS DIGITOS (13 , 14 .... 19 )
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20429 — Geração do S-1200/S-1210 com FILIAIS / DATA implantação diferentes
+
+Em Cadastro / Empresas / Filiais - aba: Parametros de Cálculo, [ 1 - colado-20261210-154000.png ] precisamos trocar as datas da implantação da FILIAL 003
 
 🔧 Melhoria | OS #20426 — S-2205 gerando com a TAG - COTA 
 
@@ -107,10 +105,6 @@ Por evento: conseguir ver os dados
 🔧 Melhoria | OS #20359 — Alteração Layout ESOCIAL - Escala 5x2
 
 Incluir no campo: Tipo de Jornada, as novas opções conforme abaixo: (Layout: [ 4 - Layout ] )
-
-🔧 Melhoria | OS #20352 — RELATORIO DE BASES - EM EXCEL
-
-Fazer o Gerador em Excel Nuvem - [ 2 - colado-20261124-152117.png ]
 
 ✅ Correção | OS #20233 — Abrir Tela pela Pesquisa Rapida
 
