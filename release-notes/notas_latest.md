@@ -1,11 +1,15 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (27/11/2026 a 12/12/2026)
+Últimos 15 dias (29/11/2026 a 14/12/2026)
 
-Atualizado em: 12/12/2026 09:01
+Atualizado em: 14/12/2026 09:01
 
 ---
 
 🗂️ APP PRATIC RH  - CLOUD
+
+🔧 Melhoria | OS #20430 — Relação de Decimo Terceiro Pelo Assistente de IA
+
+⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20391 — Colocar Funcionários ATIVOS
 
@@ -18,29 +22,6 @@ Funcionário 171 (filial 1), foi transferido dia 01/09/2026 para a filial 002, n
 🔧 Melhoria | OS #20371 — Habilitar Multiplos Empregadores na Listagem Completa
 
 Habilitar quando parametrizado Multiplos Empregadores na Listagem de Folha Completa [ 1 - colado-20261126-165455.png ]
-
-🔧 Melhoria | OS #20368 — Geração dos S-1200/S-1210 separados quando tem FILIAIS
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #20355 — DIAS CONTRATO/EXPERIÊNCIA - ESTAGIARIO
-
-Preciso dar manutenção nos campos dias de contrato e experiência no Contrato do Estagiário, no Desktop permiti [ 1 - colado-20261124-173824.png ]. Na Nuvem o campo precisa ser liberado (esta fechado apos concluir registro) [ 2 - colado-20261124-173910.png ].
-
-🔧 Melhoria | OS #20345 — Inclusão de dúvidas na IA Pratic
-
-Como vincular um evento na Tabela de Códigos Especiais ?
-Como Cadastrar Calendário?
-Como Cadastrar Tabelas de Impostos?
-Como Cadastrar Beneficiário de Pensão Judicial?
-Como Cadastrar Dependentes?
-Como Cadastrar a Classificação da Causa da Rescisão para o e-Social?
-
-🔧 Melhoria | OS #20341 — Duvidas IA
-
-Como alterar o quadro de horário para 5x2?
-Como Importar o Consignado?
-Como cadastrar uma empresa para usar Tomador de Serviço?
 
 🔧 Melhoria | OS #19800 — APP RH NUVEM - IMPLEMENTACAO DO ASSISTENTE DE IA
 
