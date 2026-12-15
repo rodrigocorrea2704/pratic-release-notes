@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (29/11/2026 a 14/12/2026)
+Últimos 15 dias (30/11/2026 a 15/12/2026)
 
-Atualizado em: 14/12/2026 09:01
+Atualizado em: 15/12/2026 09:01
 
 ---
 
@@ -42,6 +42,10 @@ Por empresa: conseguir ver os dados
 Por evento: conseguir ver os dados
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
+
+✅ Correção | OS #20438 — Apuração manual do IRRF s/ adiantamento 
+
+Em Processamentos / Colaboradores / Calcular IRRF Adiantamento/PLR digitado: Estou tentando calcular o o IRRF, usando o Tipo = 1 e o
 
 🔧 Melhoria | OS #20433 — TIPO DE JORNADA - COM DOIS DIGITOS (13 , 14 .... 19 )
 
