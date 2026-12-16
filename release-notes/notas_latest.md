@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (30/11/2026 a 15/12/2026)
+Últimos 15 dias (01/12/2026 a 16/12/2026)
 
-Atualizado em: 15/12/2026 09:01
+Atualizado em: 16/12/2026 09:01
 
 ---
 
@@ -14,14 +14,6 @@ Atualizado em: 15/12/2026 09:01
 🔧 Melhoria | OS #20391 — Colocar Funcionários ATIVOS
 
 ⚠️ Em desenvolvimento...
-
-✅ Correção | OS #20369 — Previsão de Férias
-
-Funcionário 171 (filial 1), foi transferido dia 01/09/2026 para a filial 002, no código 238, quando ele foi transferido ele tinha 15 dias de férias do periodo 24/11/2024 a 25/11/2025, que foi gozado em 10/2026 na filial 002, [ 1 - colado-20261126-162728.png ] ou seja ele tirou 15 dias de férias ref. a esse periodo na filial 001 [ 2 - colado-20261126-162855.png ] e o restante dos 15 dias, na filial 002. E agora quando lista o relatório de previsão de férias, o sistema continua trazendo 15 dias desse período, sistema não está conseguindo olhar os históricos dessas férias. [ 3 - colado-20261126-163344.png ] [ 4 - colado-20261126-163422.png ]
-
-🔧 Melhoria | OS #20371 — Habilitar Multiplos Empregadores na Listagem Completa
-
-Habilitar quando parametrizado Multiplos Empregadores na Listagem de Folha Completa [ 1 - colado-20261126-165455.png ]
 
 🔧 Melhoria | OS #19800 — APP RH NUVEM - IMPLEMENTACAO DO ASSISTENTE DE IA
 
@@ -42,6 +34,14 @@ Por empresa: conseguir ver os dados
 Por evento: conseguir ver os dados
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
+
+🔧 Melhoria | OS #20441 — S-1210 13º e FOLHA - ULTIMO DIA DO MES
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20439 — Erro para recepcionar evento S-3000
+
+⚠️ Em desenvolvimento...
 
 ✅ Correção | OS #20438 — Apuração manual do IRRF s/ adiantamento 
 
@@ -87,10 +87,6 @@ Em Cadastro / Empresas / Filiais - aba: Parametros de Cálculo, [ 1 - colado-202
 
 ⚠️ Em desenvolvimento...
 
-🔧 Melhoria | OS #20359 — Alteração Layout ESOCIAL - Escala 5x2
-
-Incluir no campo: Tipo de Jornada, as novas opções conforme abaixo: (Layout: [ 4 - Layout ] )
-
 ✅ Correção | OS #20233 — Abrir Tela pela Pesquisa Rapida
 
 Ao executar a tela para abrir pelo pesquisar não esta abrindo Enviar notificaçao para App (app cloud) [ 2 - colado-20261028-160110.png ]
@@ -111,8 +107,3 @@ No cadastro, os dias de contrato liberam com vínculo 60/65/70/75; o vínculo fi
 🔧 Melhoria | OS #19847 — SOLICITAÇÃO / BANCO ELETRÔNICO / FUNCS EM LOTE
 
 ⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #14952 — SOLICITAÇÃO - APP HOLERITE / FÉRIAS
-
-Relatórios / Férias / Aviso de Férias / Aviso Prévio de Férias (Pagto Digital) - essa opção não existe cálculo, então precisamos ver uma forma para o cliente enviar a notificação
-Precisamos também incluir no APP, o "Recibo de Férias Modelo 2 - por Periodo", o relatório fica em: Relatórios / Férias / Recibo de Férias / Recibo de Férias - Por Periodo - acrescentar essa
