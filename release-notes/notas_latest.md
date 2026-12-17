@@ -1,11 +1,15 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (01/12/2026 a 16/12/2026)
+Últimos 15 dias (02/12/2026 a 17/12/2026)
 
-Atualizado em: 16/12/2026 09:01
+Atualizado em: 17/12/2026 09:01
 
 ---
 
 🗂️ APP PRATIC RH  - CLOUD
+
+🔧 Melhoria | OS #20443 — GERADOR CONTRATO - TOMADOR
+
+⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20430 — Relação de Decimo Terceiro Pelo Assistente de IA
 
@@ -34,6 +38,10 @@ Por empresa: conseguir ver os dados
 Por evento: conseguir ver os dados
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
+
+🔧 Melhoria | OS #20446 — 2ª PARC 13º NEGATIVA
+
+⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20441 — S-1210 13º e FOLHA - ULTIMO DIA DO MES
 
@@ -71,19 +79,7 @@ Em Cadastro / Empresas / Filiais - aba: Parametros de Cálculo, [ 1 - colado-202
 
 ⚠️ Em desenvolvimento...
 
-🔧 Melhoria | OS #20387 — ERRO CALCULO FOLHA - GUMERCINDO
-
-⚠️ Em desenvolvimento...
-
 🔧 Melhoria | OS #20382 — Novas Rubricas - Afastamento Paternidade
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #20383 — Admissão de Transferência 
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #20381 — TPJORNADA - erro envio S-2200 E S-2206
 
 ⚠️ Em desenvolvimento...
 
