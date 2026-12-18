@@ -1427,6 +1427,17 @@
       "oseCod": "20443",
       "dataProcessamento": "17/12/2026 09:01",
       "incluida": true
+    },
+    {
+      "oseCod": "20445",
+      "dataProcessamento": "18/12/2026 09:01",
+      "incluida": false,
+      "motivo": "interno"
+    },
+    {
+      "oseCod": "20451",
+      "dataProcessamento": "18/12/2026 09:01",
+      "incluida": true
     }
   ]
 }
