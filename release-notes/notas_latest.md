@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (03/12/2026 a 18/12/2026)
+Últimos 15 dias (04/12/2026 a 19/12/2026)
 
-Atualizado em: 18/12/2026 09:01
+Atualizado em: 19/12/2026 09:01
 
 ---
 
@@ -19,27 +19,21 @@ Atualizado em: 18/12/2026 09:01
 
 ⚠️ Em desenvolvimento...
 
-🔧 Melhoria | OS #19800 — APP RH NUVEM - IMPLEMENTACAO DO ASSISTENTE DE IA
-
-Consultar Admissão de colaborador demitido
-Consultar Colaboradores que recebem por pix
-Quais Colaboradores tem multiplo Vinculo?
-Existem nessa empresa Colaborador Intermitente?
-Sócios - Cadastros e Ficha de Registro + Dependentes - Cadastro e Pensão Judicial + Aniversários
-não ta respondendo perguntas sobre sócios
-Autônomos - Cadastro + Aniversários
-Conferência de Imposto - Sistema vs ESocial ->
-Tem Acesso as mesmos dados que a tela apresenta
-Rpa de Autônomos ->
-Tem Acesso as masmas informações que a pesquisa e visualização do RPA tem
-Sindicatos - dados - parametros de calculo
-Situação: ativo/inativo (se o evento está disponível para uso)
-Por empresa: conseguir ver os dados
-Por evento: conseguir ver os dados
-
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
 
+🔧 Melhoria | OS #20452 — S-1210 - TAG 13º MULTIPLO VINCULO
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20454 — Importação Faltas (Porto)
+
+⚠️ Em desenvolvimento...
+
 🔧 Melhoria | OS #20446 — 2ª PARC 13º NEGATIVA
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20444 — Rescisão / Empréstimo / Desconto 1ª parcela
 
 ⚠️ Em desenvolvimento...
 
@@ -68,14 +62,6 @@ Em Cadastro / Empresas / Filiais - aba: Parametros de Cálculo, [ 1 - colado-202
 ⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20401 — S-1200 13º SALARIO
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #20396 — S-1210 FUNC AFASTADO C/ DECIMO
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #20393 — FERIAS BI PARTIDA - CONSIGNADO RENEGOCIADO
 
 ⚠️ Em desenvolvimento...
 
