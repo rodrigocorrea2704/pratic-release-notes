@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (04/12/2026 a 19/12/2026)
+Últimos 15 dias (06/12/2026 a 21/12/2026)
 
-Atualizado em: 19/12/2026 09:01
+Atualizado em: 21/12/2026 09:01
 
 ---
 
@@ -61,9 +61,12 @@ Em Cadastro / Empresas / Filiais - aba: Parametros de Cálculo, [ 1 - colado-202
 
 ⚠️ Em desenvolvimento...
 
-🔧 Melhoria | OS #20401 — S-1200 13º SALARIO
+🔧 Melhoria | OS #20406 — Novos Afastamentos PATERNIDADE - 2027
 
-⚠️ Em desenvolvimento...
+Em Cadastro / Colaboradores / Funcionários - campo situação / motivo de afastamentos, [ 1 - colado-20261204-153400.png ] adicionar os novos código abaixo:
+Licença-paternidade - trocar o código 32 para 46 - as regras do cálculo vai ser igual o Q1 e no xml do S-2230 levar o código 46 se o afastamento for maior que 01/01/2027
+Licença-paternidade - Afastamento temporário por motivo de licença-paternidade para o responsável parental sobreviventeou decorrente de adoção ou de guarda judicial de criança ou adolescente - as regras do cálculo ai ser igual o afastamento 20
+Licença-paternidade- Antecipação e/ou prorrogação mediante atestado médico - as regras do cálculo vai ser igual Q2
 
 🔧 Melhoria | OS #20382 — Novas Rubricas - Afastamento Paternidade
 
@@ -83,9 +86,5 @@ S-2206 já transmitido: marcar "Gerar o S-2206 de reversão" e transmitir o novo
 No cadastro, os dias de contrato liberam com vínculo 60/65/70/75; o vínculo fica bloqueado enquanto estiver efetivado (use o Desfazer).
 
 🔧 Melhoria | OS #20133 — Menu Adicionado no Atalho / Não funciona
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #19847 — SOLICITAÇÃO / BANCO ELETRÔNICO / FUNCS EM LOTE
 
 ⚠️ Em desenvolvimento...
