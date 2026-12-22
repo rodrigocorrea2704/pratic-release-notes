@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (06/12/2026 a 21/12/2026)
+Últimos 15 dias (07/12/2026 a 22/12/2026)
 
-Atualizado em: 21/12/2026 09:01
+Atualizado em: 22/12/2026 09:01
 
 ---
 
@@ -20,6 +20,10 @@ Atualizado em: 21/12/2026 09:01
 ⚠️ Em desenvolvimento...
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
+
+🔧 Melhoria | OS #20460 — Cálculo Férias com IRRF 
+
+⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20452 — S-1210 - TAG 13º MULTIPLO VINCULO
 
