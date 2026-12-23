@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (07/12/2026 a 22/12/2026)
+Últimos 15 dias (08/12/2026 a 23/12/2026)
 
-Atualizado em: 22/12/2026 09:01
+Atualizado em: 23/12/2026 09:01
 
 ---
 
@@ -22,6 +22,10 @@ Atualizado em: 22/12/2026 09:01
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
 
 🔧 Melhoria | OS #20460 — Cálculo Férias com IRRF 
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20453 — Cálculo da Folha / Horas Extras / Escala 5x2
 
 ⚠️ Em desenvolvimento...
 
@@ -75,6 +79,12 @@ Licença-paternidade- Antecipação e/ou prorrogação mediante atestado médico
 🔧 Melhoria | OS #20382 — Novas Rubricas - Afastamento Paternidade
 
 ⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20321 — ALTERAÇÕES ESCALA 5X2 - PEC Nº 141/2026
+
+Funcs 0007 
+Funcs 0011 (horista com DSR): precisa calcular o evento 2 (salário em 
+Funcs 
 
 ✅ Correção | OS #20233 — Abrir Tela pela Pesquisa Rapida
 
