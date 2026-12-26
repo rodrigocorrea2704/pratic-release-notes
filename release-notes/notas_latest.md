@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (10/12/2026 a 25/12/2026)
+Últimos 15 dias (11/12/2026 a 26/12/2026)
 
-Atualizado em: 25/12/2026 09:01
+Atualizado em: 26/12/2026 09:01
 
 ---
 
@@ -69,10 +69,6 @@ Em Processamentos / Colaboradores / Calcular IRRF Adiantamento/PLR digitado: Est
 
 Em Cadastro / Empresas / Filiais - aba: Parametros de Cálculo, [ 1 - colado-20261210-154000.png ] precisamos trocar as datas da implantação da FILIAL 003
 
-🔧 Melhoria | OS #20426 — S-2205 gerando com a TAG - COTA 
-
-⚠️ Em desenvolvimento...
-
 🔧 Melhoria | OS #20406 — Novos Afastamentos PATERNIDADE - 2027
 
 Em Cadastro / Colaboradores / Funcionários - campo situação / motivo de afastamentos, [ 1 - colado-20261204-153400.png ] adicionar os novos código abaixo:
@@ -80,20 +76,8 @@ Licença-paternidade - trocar o código 32 para 46 - as regras do cálculo vai s
 Licença-paternidade - Afastamento temporário por motivo de licença-paternidade para o responsável parental sobreviventeou decorrente de adoção ou de guarda judicial de criança ou adolescente - as regras do cálculo ai ser igual o afastamento 20
 Licença-paternidade- Antecipação e/ou prorrogação mediante atestado médico - as regras do cálculo vai ser igual Q2
 
-🔧 Melhoria | OS #20382 — Novas Rubricas - Afastamento Paternidade
-
-⚠️ Em desenvolvimento...
-
 🔧 Melhoria | OS #20321 — ALTERAÇÕES ESCALA 5X2 - PEC Nº 141/2026
 
 Funcs 0007 
 Funcs 0011 (horista com DSR): precisa calcular o evento 2 (salário em 
 Funcs 
-
-✅ Correção | OS #20233 — Abrir Tela pela Pesquisa Rapida
-
-Ao executar a tela para abrir pelo pesquisar não esta abrindo Enviar notificaçao para App (app cloud) [ 2 - colado-20261028-160110.png ]
-
-🔧 Melhoria | OS #20133 — Menu Adicionado no Atalho / Não funciona
-
-⚠️ Em desenvolvimento...
