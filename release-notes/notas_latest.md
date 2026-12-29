@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (13/12/2026 a 28/12/2026)
+Últimos 15 dias (14/12/2026 a 29/12/2026)
 
-Atualizado em: 28/12/2026 09:01
+Atualizado em: 29/12/2026 09:01
 
 ---
 
@@ -20,6 +20,10 @@ Atualizado em: 28/12/2026 09:01
 ⚠️ Em desenvolvimento...
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
+
+✅ Correção | OS #20465 — S-2299 MULTIPLO VINCULO/ DATA DEMISSÃO DIFERENTES
+
+O E-social validou o S-2299 do func cód 355 enviado primeiro [ 1 - colado-20261222-090436.png ];
 
 🔧 Melhoria | OS #20466 — Férias com Empréstimo
 
