@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (14/12/2026 a 29/12/2026)
+Últimos 15 dias (15/12/2026 a 30/12/2026)
 
-Atualizado em: 29/12/2026 09:01
+Atualizado em: 30/12/2026 09:01
 
 ---
 
@@ -15,17 +15,21 @@ Atualizado em: 29/12/2026 09:01
 
 ⚠️ Em desenvolvimento...
 
-🔧 Melhoria | OS #20430 — Relação de Decimo Terceiro Pelo Assistente de IA
+🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
+
+🔧 Melhoria | OS #20477 — Férias / Alteração Período Aquisitivo
 
 ⚠️ Em desenvolvimento...
-
-🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
 
 ✅ Correção | OS #20465 — S-2299 MULTIPLO VINCULO/ DATA DEMISSÃO DIFERENTES
 
 O E-social validou o S-2299 do func cód 355 enviado primeiro [ 1 - colado-20261222-090436.png ];
 
 🔧 Melhoria | OS #20466 — Férias com Empréstimo
+
+⚠️ Em desenvolvimento...
+
+🔧 Melhoria | OS #20459 — ASSISTENCIAL RESUMO SINDICATO FOLHA
 
 ⚠️ Em desenvolvimento...
 
@@ -60,10 +64,6 @@ O E-social validou o S-2299 do func cód 355 enviado primeiro [ 1 - colado-20261
 🔧 Melhoria | OS #20439 — Erro para recepcionar evento S-3000
 
 ⚠️ Em desenvolvimento...
-
-✅ Correção | OS #20438 — Apuração manual do IRRF s/ adiantamento 
-
-Em Processamentos / Colaboradores / Calcular IRRF Adiantamento/PLR digitado: Estou tentando calcular o o IRRF, usando o Tipo = 1 e o
 
 🔧 Melhoria | OS #20406 — Novos Afastamentos PATERNIDADE - 2027
 
