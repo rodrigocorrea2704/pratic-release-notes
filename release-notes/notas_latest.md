@@ -1,7 +1,7 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (15/12/2026 a 30/12/2026)
+Últimos 15 dias (16/12/2026 a 31/12/2026)
 
-Atualizado em: 30/12/2026 09:01
+Atualizado em: 31/12/2026 09:01
 
 ---
 
@@ -16,6 +16,10 @@ Atualizado em: 30/12/2026 09:01
 ⚠️ Em desenvolvimento...
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
+
+🔧 Melhoria | OS #20490 — Folha de Tomador de Serviço
+
+⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20477 — Férias / Alteração Período Aquisitivo
 
@@ -58,10 +62,6 @@ O E-social validou o S-2299 do func cód 355 enviado primeiro [ 1 - colado-20261
 ⚠️ Em desenvolvimento...
 
 🔧 Melhoria | OS #20441 — S-1210 13º e FOLHA - ULTIMO DIA DO MES
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #20439 — Erro para recepcionar evento S-3000
 
 ⚠️ Em desenvolvimento...
 
