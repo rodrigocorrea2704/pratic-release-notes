@@ -1,17 +1,13 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (16/12/2026 a 31/12/2026)
+Últimos 15 dias (17/12/2026 a 01/01/2027)
 
-Atualizado em: 31/12/2026 09:01
+Atualizado em: 01/01/2027 09:01
 
 ---
 
 🗂️ APP PRATIC RH  - CLOUD
 
 🔧 Melhoria | OS #20451 — Cadastrar ADMISSÃO - Campo Tipo da Jornada
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #20443 — GERADOR CONTRATO - TOMADOR
 
 ⚠️ Em desenvolvimento...
 
@@ -53,15 +49,7 @@ O E-social validou o S-2299 do func cód 355 enviado primeiro [ 1 - colado-20261
 
 ⚠️ Em desenvolvimento...
 
-🔧 Melhoria | OS #20446 — 2ª PARC 13º NEGATIVA
-
-⚠️ Em desenvolvimento...
-
 🔧 Melhoria | OS #20444 — Rescisão / Empréstimo / Desconto 1ª parcela
-
-⚠️ Em desenvolvimento...
-
-🔧 Melhoria | OS #20441 — S-1210 13º e FOLHA - ULTIMO DIA DO MES
 
 ⚠️ Em desenvolvimento...
 
