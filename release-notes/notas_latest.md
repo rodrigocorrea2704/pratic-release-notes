@@ -1,15 +1,9 @@
 📋 Notas de Alterações — Pratic RH / Pratic SIP
-Últimos 15 dias (17/12/2026 a 01/01/2027)
+Últimos 15 dias (18/12/2026 a 02/01/2027)
 
-Atualizado em: 01/01/2027 09:01
+Atualizado em: 02/01/2027 09:01
 
 ---
-
-🗂️ APP PRATIC RH  - CLOUD
-
-🔧 Melhoria | OS #20451 — Cadastrar ADMISSÃO - Campo Tipo da Jornada
-
-⚠️ Em desenvolvimento...
 
 🗂️ FOLHA DE PAGAMENTO - BANCO DE DADOS
 
